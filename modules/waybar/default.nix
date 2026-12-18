@@ -228,7 +228,7 @@ in
 
           clock = {
             format = "{:%a %b %d  %H:%M}";
-            format-alt = "{:%A, %-d %B %Y  %H:%M}"; # click to toggle
+            format-alt = "{:%A, %d %B %Y  %H:%M}"; # click to toggle
             tooltip-format = "<tt><small>{calendar}</small></tt>";
           };
           tray.spacing = 10;
